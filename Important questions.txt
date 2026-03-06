@@ -1,0 +1,93 @@
+Important questions
+1. what is difference between Asp.net webforms and Asp.net Mvc?
+2. what are filters in mvc?
+3. difference between authentication & autherization
+3. what is difference between viewbag & view data?
+4. what is temp data? and how we can keep alive tempdata?
+5. how to pass data from controller to view?
+6. what is model binding?
+7. what is route attribute?
+8. what is difference between class and structure?
+9. what is singleton pattern?
+10. what is dependency injection?
+11. what Is static class?
+12. what is stored procedure and tell me 5 advantages of it?
+13. what is difference between Sp and functions and what are types and purpose of it?
+14. what is temp table?
+15. what is indexing? purpose of cluster indexing
+16. why non cluster indexing needed and what is disadvantage of it?
+17. what are triggers ?
+18. what is purpose of view ? can we update data using view? If yes then how?
+19. what Is middle ware?
+20. what are service life time and purpose of it? 
+21. sql self join query
+22. when to use left,right and cross join?
+23. how to improve performance of your asp.net core web api?
+24. how to improve performance of your angular application?
+25. how to secure asp.net core web api?
+26. how to secure angular application?
+27. fork join in angular?
+28. upload large file In angular?
+29. how we can implement the pagination in Sql serever
+30. Change detector strategy
+31. records in C#
+32. what is the difference between hash table & dictionary
+33. what is the difference between Asp.net core & asp.net & EntityFrame work
+34. which is better better for ORM like EntityFramework or ADO? what is the advantages and disadvantages
+    which one we can choose between them
+35. Reflections in C#
+36. Write a code to call multiple API's in parallel
+37. when we create a new .net 6 or .net 7 console application, there is no explicit main method  in program.cs file. why is that? and how does the application know where to start the execution?
+38. what is concurrency issue in an application, and how do you handle it? is this related to performance?
+39. How to do memory optimization?
+40. Break & continue & return & yield
+41. what is TPL?
+42. What is TPL vs Thread?
+43.  Async vs Thread?
+44.  how to start task?
+45. what is async & await?
+46. difference between async/await and TPL?
+47. what is the use 'track by' in Angular?
+48. what are the different storage types
+49. what is cache? what are the different types of cache
+50. what is distributed cache?
+51. What is cookie? when we will use this? how can we enable cookie? which cases we can use this?
+51. merge & Triggers 
+52. diff between Row_number() & Dense rank() & rank()? when we will use
+53. Pivot & unpivot in sql server
+54. Linq : Immediate execution & Deferred Execution
+55. URL Versioning & Header Versioning & Media Type Versioning
+56. Delegates & Events
+57. How did you identify slow queries?
+58. How did you optimize stored procedures?
+59. How did you design indexes?
+60. how did you handle deadlocks?
+61. how did you improve query execution log?
+62. how did you use CTE?
+63. how did you handle large tables?
+64. how did you implement pagination?
+65. how did you tune joins?
+66. How did you avoid table scans?
+67. How did you handle blocking issues?
+68. How did you manage transactions?
+69. how did you handle data consistency?
+70. How did you optimize reports?
+71. How did you handle SQl injection?
+72. How did you archive old data?
+73. How did you handle production DB issues?
+74. What SQL mistake caused production issue?
+75. How did you fix performance degradation?
+76. Biggest SQL tuning Success?
+77. What is ngx,npx,ng? what is the difference between them? what is the purpose of using this in real time?
+78. Brief details about IIS & Kestrel, how its useful and helful? what it will do in real time dotnet core application?
+79. What is HostService & Background Service & Channel?(Advanced concept)
+80. What is the difference between throw & exception handler? 
+
+
+
+
+
+
+
+
+
